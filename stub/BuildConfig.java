@@ -1,0 +1,1 @@
+package cz.adaptech.tesseract4android; public class BuildConfig { public static final String FLAVOR="standard"; public static final String VERSION_NAME="4.7.0"; public static final boolean DEBUG=false; }

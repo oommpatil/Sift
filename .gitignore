@@ -1,0 +1,8 @@
+build/
+assets/
+sift.keystore
+*.keystore
+*.jks
+*.apk
+*.idsig
+.DS_Store

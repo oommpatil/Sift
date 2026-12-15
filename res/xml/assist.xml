@@ -1,0 +1,4 @@
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="com.sift.assist.SessionService"
+    android:recognitionService="com.sift.assist.StubRecognizer"
+    android:supportsAssist="true" />
