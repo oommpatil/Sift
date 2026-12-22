@@ -1,12 +1,14 @@
 # Sift
 
-Personal Android assistant, opened by holding the power button (assist gesture). Freezes the screen, OCRs it offline with Tesseract, and lets you select text directly on it: Copy, Share, Search (DuckDuckGo), Open (link/email/phone) and Define (Wiktionary).
+Personal Android assistant, opened by holding the power button (assist gesture). Freezes the screen, reads it with Tesseract OCR on the device, and lets you select text directly on it: Copy, Share, Search (DuckDuckGo), Open (link/email/phone), Define (Wiktionary) and Translate into English (MyMemory). It also scans QR codes.
 
-- Package `com.sift.assist`, label Sift, arm64 only
-- OCR: Tesseract 4.7.0, English plus up to 3 of 20 chosen languages
-- No Google services. The only network call is `en.wiktionary.org` (see `res/xml/net.xml`)
-
+- Package `com.om.assist`, label Sift, Android 10+, arm64 only
+- OCR: Tesseract 4.7.0, automatic language detection; pin up to 3 languages to be checked first
+- No Google services. Text is read on the device; Define and Translate send it to `en.wiktionary.org` and `api.mymemory.translated.net`, and Search opens DuckDuckGo
 ## Build
+
+> The source here is older than the latest release APK.
+
 No Gradle or Android Studio. On Ubuntu as root:
 
     bash build.sh        # output: build/Sift.apk
